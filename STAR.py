@@ -1,0 +1,22 @@
+import turtle
+turtle.Screen().bgcolor("yellow")
+turtle.Screen().setup(500,600)
+b=turtle.Turtle()
+b.forward(100)
+b.left(120)
+b.forward(100)
+b.left(120)
+b.forward(100)
+
+b.penup()
+b.right(150)
+b.forward(50)
+b.right(90)
+b.pendown()
+b.forward(100)
+b.right(120)
+b.forward(100)
+b.right(120)
+b.forward(100)
+
+turtle.done()
